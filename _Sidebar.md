@@ -2,3 +2,4 @@
 - Geometry
   - [Circle](https://github.com/LJMSU/mathematica/wiki/Circle)
   - [Rectangle](https://github.com/LJMSU/mathematica/wiki/Rectangle)
+  - [Square](https://github.com/LJMSU/mathematica/wiki/Square)
