@@ -8,6 +8,7 @@ mathematica.Rectangle(length, width)
 |:----------:|:-----------------------:|
 |   length   | length of the rectangle |
 |    width   |  width of the rectangle |
+
 Methods: 
 
 - getters
