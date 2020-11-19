@@ -11,7 +11,7 @@ mathematica.Rectangle(length, width)
 Methods: 
 
 - getters
-  - area = the area of the circle
+  - area = the area of the rectangle
   - perimeter = the perimeter
   - diagonal = the length of the diagonal
 
@@ -24,16 +24,16 @@ Rectangle { length: length, width: width }
 Example:
 
 ```js
-const square = new mathematica.Square(259878);
-console.log(square);
-// expected: 
-console.log(square.area);
-// expected: 
-console.log(square.diagonal);
-console.log(square.perimeter);
+const rectangle = new mathematica.Rectangle(259, 878);
+console.log(rectangle);
+// Rectangle { length: 259, width: 878 }
 
-Square { length: 259878, width: 259878 }
-67536574884
-367522.9921623952
-1039512
+console.log(rectangle.area);
+// 227402
+
+console.log(rectangle.perimeter);
+// 2274
+
+console.log(rectangle.diagonal);
+// 915.4042822709538
 ```
