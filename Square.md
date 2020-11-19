@@ -8,6 +8,7 @@ mathematica.Square(length)
 | parameters |       description       |
 |:----------:|:-----------------------:|
 |   length   | length of the rectangle |
+
 Methods: 
 
 - getters
