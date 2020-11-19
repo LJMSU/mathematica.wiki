@@ -12,7 +12,7 @@ Methods:
 
 - getters
   - area = the area of the circle
-  - circumference = the circumference
+  - perimeter = the perimeter
   - diagonal = the length of the diagonal
 
 Returns:
@@ -24,16 +24,16 @@ Rectangle { length: length, width: width }
 Example:
 
 ```js
-const rect = new mathematica.Rectangle(5, 8);
-console.log(rect);
-// expected: Rectangle { length: 5, width: 8 }
+const square = new mathematica.Square(259878);
+console.log(square);
+// expected: 
+console.log(square.area);
+// expected: 
+console.log(square.diagonal);
+console.log(square.perimeter);
 
-console.log(rect.area);
-// expected: 40
-
-console.log(rect.diagonal);
-// expected: 9.433981132056603
-
-console.log(rect.perimeter);
-// expected: 26
+Square { length: 259878, width: 259878 }
+67536574884
+367522.9921623952
+1039512
 ```
