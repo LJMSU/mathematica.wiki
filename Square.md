@@ -5,10 +5,9 @@ Description: creates a square object (syntactic sugar for `mathematica.Rectangle
 ```js
 mathematica.Square(length)
 ```
-| parameters |       description       |
-|:----------:|:-----------------------:|
-|   length   | length of the rectangle |
-
+| parameters |      description     |  value |  default  |
+|:----------:|:--------------------:|:------:|:---------:|
+|   length   | length of the square | number | undefined |
 Methods: 
 
 - getters
