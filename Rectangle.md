@@ -4,10 +4,10 @@ Description: creates a rectangle object
 ```js
 mathematica.Rectangle(length, width)
 ```
-| parameters |       description       |
-|:----------:|:-----------------------:|
-|   length   | length of the rectangle |
-|    width   |  width of the rectangle |
+| parameters |       description       |  value |  default  |
+|:----------:|:-----------------------:|:------:|:---------:|
+|   length   | length of the rectangle | number | undefined |
+|    width   |  width of the rectangle | number | undefined |
 
 Methods: 
 
