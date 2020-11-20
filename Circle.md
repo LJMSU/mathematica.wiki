@@ -5,10 +5,10 @@ Description: creates a circle object
 ```js
 Mathematica.Circle(input [, type])
 ```
-| parameters |        description       |
-|:----------:|:------------------------:|
-|    input   |  the radius or diameter  |
-|    type    | specifies the input type |
+| parameters |        description       |                 value                |  default  |
+|:----------:|:------------------------:|:------------------------------------:|:---------:|
+|    input   |  the radius or diameter  |                number                | undefined |
+|    type    | specifies the input type | string 'r'/'radius' & 'd'/'diameter' |    'r'    |
 
 Methods: 
 
@@ -25,7 +25,7 @@ Circle { radius: radius, diameter: diameter }
 Example:
 
 ```js
-const circle = new mathematica.Circle(10, 10);
+const circle = new mathematica.Circle(10);
 console.log(circle)
 // expected: Circle { radius: 10, diameter: 20 }
 
